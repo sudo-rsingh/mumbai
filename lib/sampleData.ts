@@ -128,6 +128,8 @@ export function generateSampleData(): FinancialProfile {
     goals,
     employmentType: 'mixed',
     riskTolerance: 'moderate',
+    assets: [],
+    liabilities: [],
   };
 }
 
